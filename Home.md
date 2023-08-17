@@ -29,7 +29,6 @@ Asiakkaalla on käytössä Linux-pohjainen NGINX-palvelin, joka toimii reverse p
 
 | Linkki | Sisältö |
 |---|---|
-
 # Asiakasvaatimukset
 Asiakas haluaa, että sovelluksella on seuraavat perusominaisuudet:
 1. Sovellusta voidaan käyttää erilaisilla laitteilla. Sää- ja sähkön hintatietoja tutkitaan useimmiten älypuhelimen näytöltä. Myöhemmin on tarkoitus lanseerata tabletilta käytettävä älykotisovellus. Satunnaisesti sovellusta käytetään myös tietokoneelta. Varsinaisesta kotiautomaatiosta huolehditaan Raspberry Pi -mikro-ohjaimen avulla.
@@ -43,7 +42,6 @@ Asiakas haluaa, että sovelluksella on seuraavat perusominaisuudet:
 
 | Linkki | Sisältö |
 |---|---|
-
 [https://www.figma.com/](https://www.figma.com/) | Figma web-luonnosten ja prototyyppien tekemiseen tarkoitettu työkalu
 [https://www.pexels.com/fi-fi/](https://www.pexels.com/fi-fi/) | Kuvapankki
 [https://pixabay.com/](https://pixabay.com/) | Kuvapankki
