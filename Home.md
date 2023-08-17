@@ -5,3 +5,13 @@ Sovellus koostuu Web-sivustosta, joka näyttää sähkön tuntihinnat seuraavan 
 
 
 ![Sovelluksen perusarkkitehtuuri](https://github.com/LehtJan/SmartHome/blob/main/docs/SmartHome.drawio.png)
+
+
+Web-palvelin
+Palvelin toteutetaan Node.js-kirjaston toimintojen avulla. Seuraavassa taulukossa on joitakin linkkejä vanhoihin Node.js-harjoituksiin ja Internetin tietolähteisiin.
+
+Linkki	Sisältö
+https://github.com/MikaVainio/PostgreSQL-WEB-API/wiki	Perustietoja Node-pohjaisen API:n rakentamiseen
+https://github.com/MikaVainio/Huoltotietokanta/wiki	Wikisivuilla joitakin hyödyllisiä linkkejä tukisivuihin
+https://www.tutorialspoint.com/nodejs/nodejs_express_framework.htm	Tutoriaali Express-kirjaston käyttämisestä Node.js-palvelimessa
+https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/Introduction	Node.js- ja Express-kirjastojen esittely MDN:n sivustolla
