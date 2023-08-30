@@ -13,5 +13,7 @@ Dokumentin pitäisi sisältää seuraavat asiat:
 
 ## Dokumenttien tallentaminen ⬇️
 
-Työaikainen dokumentaatio voidaan sijoittaa sovelluskehityshaaran alle tehtyihin moduulikohtaisiin haaroihin (feature). Kun julkaistaan uusi versio (ja mahdollisesti tuhotaan sovelluskehityshaara), dokumentaatiota siistitään ja yhdenmukaistetaan kokoamalla moduulikohtaiset dokumentit yhdeksi versiokohtaiseksi dokumentiksi.
+Työaikainen dokumentaatio voidaan sijoittaa sovelluskehityshaaran alle tehtyihin moduulikohtaisiin haaroihin (feature).
+
+Kun julkaistaan uusi versio (ja mahdollisesti tuhotaan sovelluskehityshaara), dokumentaatiota siistitään ja yhdenmukaistetaan kokoamalla moduulikohtaiset dokumentit yhdeksi versiokohtaiseksi dokumentiksi.
 
