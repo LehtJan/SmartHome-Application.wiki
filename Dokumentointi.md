@@ -10,3 +10,8 @@ Dokumentin pitäisi sisältää seuraavat asiat:
 * Testausvaiheessa kirjataan testien lopputulokset ja tallennetaan testimoduulien koodi repositorioon
 * Jos koodia katselmoidaan ja siitä tehdään pöytäkirja, se liitetään dokumentaatioon
 * Joskus tehdään ns. esitutkimus, jossa kerätään käytettävien työkalujen ja kirjastojen manuaalit, nykyisin kirjataan linkit työkalujen sivustoihin.
+
+## Dokumenttien tallentaminen ⬇️
+
+Työaikainen dokumentaatio voidaan sijoittaa sovelluskehityshaaran alle tehtyihin moduulikohtaisiin haaroihin (feature). Kun julkaistaan uusi versio (ja mahdollisesti tuhotaan sovelluskehityshaara), dokumentaatiota siistitään ja yhdenmukaistetaan kokoamalla moduulikohtaiset dokumentit yhdeksi versiokohtaiseksi dokumentiksi.
+
