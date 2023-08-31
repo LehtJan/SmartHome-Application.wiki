@@ -28,3 +28,8 @@ Pros | Cons
 |---|---|
 Paljon materiaalia/ohjeita |
 
+### D3
+Pros | Cons
+|---|---|
+Tarjoaa suuren määrän graafityyppejä | Korkea oppimiskynnys
+Hienot animaatiot | 
