@@ -17,3 +17,14 @@ jatkuu myöhemmin
 
 ## Chart-kirjasto vertailu
 
+### Chart.js
+Pros | Cons
+|---|---|
+Helppo tehdä (koodi osa) | 
+Valmiit, pienet animaatiot |
+
+### Google Charts
+Pros | Cons
+|---|---|
+Paljon materiaalia/ohjeita | Ehkä hieman vaikeampi kuin Chart.js
+
