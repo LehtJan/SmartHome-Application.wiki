@@ -26,5 +26,5 @@ Valmiit, pienet animaatiot |
 ### Google Charts
 Pros | Cons
 |---|---|
-Paljon materiaalia/ohjeita | Ehkä hieman vaikeampi kuin Chart.js
+Paljon materiaalia/ohjeita |
 
