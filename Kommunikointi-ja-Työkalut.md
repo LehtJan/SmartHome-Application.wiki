@@ -14,3 +14,6 @@ Figman saat ladattua [täältä](https://www.figma.com/)
 Jotta voit käyttää Figmaa tulee sinun rekisteröityä käyttäjätunnuksia varten.
 
 jatkuu myöhemmin
+
+## Chart-kirjasto vertailu
+
