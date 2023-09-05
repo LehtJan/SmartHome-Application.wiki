@@ -15,3 +15,5 @@ Jotta voit käyttää Figmaa tulee sinun rekisteröityä käyttäjätunnuksia va
 
 jatkuu myöhemmin
 
+### Chart-kirjasto 📊
+Olemme päättäneet käyttää Chart.js -työkalua, koska se on helppokäyttöinen ja näyttää hyvältä. Vaikka saatamme vielä vaihtaa sitä myöhemmin...
