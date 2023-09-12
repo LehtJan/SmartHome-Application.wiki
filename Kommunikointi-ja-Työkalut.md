@@ -17,3 +17,15 @@ jatkuu myöhemmin
 
 ### Chart-kirjasto 📊
 Olemme päättäneet käyttää Chart.js -työkalua, koska se on helppokäyttöinen ja näyttää hyvältä. Vaikka saatamme vielä vaihtaa sitä myöhemmin...
+
+### Versionhallinta
+Versionhallintaan käytetään Github-repositoriota. Paikallisesti versiointiin käytetään Github Desktop-sovellusta ja Visual Studio Coden työkaluja. Ne edellyttävät Git:n asentamisen.
+
+### API-testaus
+Postman
+
+### SQL-tietokannat
+SQL PowerArchitect, dBeaver, PostgreSQL, PGAdmin
+
+### Tekoäly
+Orange
