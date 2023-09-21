@@ -29,3 +29,6 @@ SQL PowerArchitect, dBeaver, PostgreSQL, PGAdmin
 
 ### Tekoäly
 Orange
+
+### nodejs scheduler-kirjasto
+Valittiin kirjasto **Cron**
