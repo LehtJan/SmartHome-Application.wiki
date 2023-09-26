@@ -74,3 +74,5 @@ Cron tarjoaa monia hyödyllisiä ominaisuuksia ja etuja verrattuna muihin vaihto
     <td>29.2KB</td>
   </tr>
 </table>
+
+Linkki toiseen vertailuun https://npmcompare.com/compare/cron,node-cron,node-schedule, jossa Cronilla oli eniten pisteitä.
