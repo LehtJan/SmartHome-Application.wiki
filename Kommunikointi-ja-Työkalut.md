@@ -17,17 +17,6 @@ Jotta voit käyttää Figmaa tulee sinun rekisteröityä käyttäjätunnuksia va
 
 ---
 
-### Chart-kirjasto 📊
-Päätimme käyttää Chart.js -työkalua. Vaikka esim. Google Charts ja D3 ovat molemmat suosittuja vaihtoehtoja, valittiin Chart.js koska se:
-1. On helppo käyttää ja konfiguroida
-2. Vaatii vähemmän koodia kuin esim. Google Charts tai D3
-3. Se tarjoaa myös laajan valikoiman kaaviotyyppejä ja -tyylejä
-4. Kevyt ja nopea
-5. Hyvin dokumentoitu
-6. Suuri käyttäjäkunta
-
----
-
 ### Versionhallinta
 Versionhallintaan käytetään Github-repositoriota. Paikallisesti versiointiin käytetään Github Desktop-sovellusta ja Visual Studio Coden työkaluja. Ne edellyttävät Git:n asentamisen.
 
@@ -45,6 +34,17 @@ SQL PowerArchitect, dBeaver, PostgreSQL, PGAdmin
 
 ### Tekoäly
 Orange
+
+---
+
+### Chart-kirjasto 📊
+Päätimme käyttää Chart.js -työkalua. Vaikka esim. Google Charts ja D3 ovat molemmat suosittuja vaihtoehtoja, valittiin Chart.js koska se:
+1. On helppo käyttää ja konfiguroida
+2. Vaatii vähemmän koodia kuin esim. Google Charts tai D3
+3. Se tarjoaa myös laajan valikoiman kaaviotyyppejä ja -tyylejä
+4. Kevyt ja nopea
+5. Hyvin dokumentoitu
+6. Suuri käyttäjäkunta
 
 ---
 
