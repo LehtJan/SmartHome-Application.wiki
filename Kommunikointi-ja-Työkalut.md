@@ -7,27 +7,46 @@ Käytetään kommunikoinnissa Slackkiä:
 Discord-kanava on tehty mutta discordin sijaan käytämme slackkiä.
 [Linkki discord-kanavalle voimassa 30pv](https://discord.gg/K8XCpD62)
 
+---
+
 # Työkalut
 
 Suunnitteluvaiheessa käytämme työkaluna Figmaa.
 Figman saat ladattua [täältä](https://www.figma.com/)
 Jotta voit käyttää Figmaa tulee sinun rekisteröityä käyttäjätunnuksia varten.
 
+---
 
 ### Chart-kirjasto 📊
-Olemme päättäneet käyttää Chart.js -työkalua, koska se on helppokäyttöinen ja näyttää hyvältä. Vaikka saatamme vielä vaihtaa sitä myöhemmin...
+Päätimme käyttää Chart.js -työkalua. Vaikka esim. Google Charts ja D3 ovat molemmat suosittuja vaihtoehtoja, valittiin Chart.js koska se:
+1. On helppo käyttää ja konfiguroida
+2. Vaatii vähemmän koodia kuin esim. Google Charts tai D3
+3. Se tarjoaa myös laajan valikoiman kaaviotyyppejä ja -tyylejä
+4. Kevyt ja nopea
+5. Hyvin dokumentoitu
+6. Suuri käyttäjäkunta
+
+---
 
 ### Versionhallinta
 Versionhallintaan käytetään Github-repositoriota. Paikallisesti versiointiin käytetään Github Desktop-sovellusta ja Visual Studio Coden työkaluja. Ne edellyttävät Git:n asentamisen.
 
+---
+
 ### API-testaus
 Postman
+
+---
 
 ### SQL-tietokannat
 SQL PowerArchitect, dBeaver, PostgreSQL, PGAdmin
 
+---
+
 ### Tekoäly
 Orange
+
+---
 
 ### nodejs scheduler-kirjasto ⌚
 **Cron**
@@ -85,3 +104,7 @@ Kaiken kaikkiaan uskomme, että se täyttää tarpeemme ja auttaa meitä saavutt
 </table>
 
 Linkki toiseen vertailuun https://npmcompare.com/compare/cron,node-cron,node-schedule, jossa Cronilla oli eniten pisteitä.
+
+---
+
+### 
