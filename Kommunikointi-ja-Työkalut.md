@@ -31,7 +31,9 @@ SQL PowerArchitect, dBeaver, PostgreSQL, PGAdmin
 Orange
 
 ### nodejs scheduler-kirjasto ⌚
-Valittiin kirjasto **Cron**
+Valittiin kirjasto **Cron**.
+
+Cron tarjoaa monia hyödyllisiä ominaisuuksia ja etuja verrattuna muihin vaihtoehtoihin.
 
 <table>
   <tr>
