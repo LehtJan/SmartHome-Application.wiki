@@ -1,5 +1,5 @@
 
-# Kommunikointi
+# Kommunikointi 🗣️
 
 Käytetään kommunikoinnissa Slackkiä:
 [Slack Team 6 kanavan suora linkki](https://join.slack.com/t/smarthomeappl-xcv1185/shared_invite/zt-21g9qk6jq-edpfZzPRbZJfkeZFWLQFZg)
@@ -9,7 +9,7 @@ Discord-kanava on tehty mutta discordin sijaan käytämme slackkiä.
 
 ---
 
-# Työkalut
+# Työkalut 🛠️
 
 Suunnitteluvaiheessa käytämme työkaluna Figmaa.
 Figman saat ladattua [täältä](https://www.figma.com/)
@@ -107,4 +107,11 @@ Linkki toiseen vertailuun https://npmcompare.com/compare/cron,node-cron,node-sch
 
 ---
 
-### 
+### PostgreSQL -kirjasto 🖥️
+
+Lopulta vertailimme tarkkaan sekä Node-postgresia että Sequelizea. Päätimme käyttää Node-postgresia, parin asian takia:
+
+1. Sequelize tarvitsee node-postgressia toimiakseen, joten miksi käyttää ylimääräistä kirjastoa, kun voimme käyttää vain yhtä?
+2. Node-postgres on helppo käyttää ja konfiguroida
+3. koska käytämme PostgreSQL-tietokantaa, päätimme, että Node-postgres olisi parempi valinta kuin Sequelize, koska se on suunniteltu erityisesti PostgreSQL:lle.
+![image](https://github.com/LehtJan/SmartHome-Application/assets/112470720/a8cd3964-5f8c-4d75-abae-daaae57cc8bf)
