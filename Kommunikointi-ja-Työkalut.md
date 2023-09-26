@@ -13,7 +13,6 @@ Suunnitteluvaiheessa käytämme työkaluna Figmaa.
 Figman saat ladattua [täältä](https://www.figma.com/)
 Jotta voit käyttää Figmaa tulee sinun rekisteröityä käyttäjätunnuksia varten.
 
-jatkuu myöhemmin
 
 ### Chart-kirjasto 📊
 Olemme päättäneet käyttää Chart.js -työkalua, koska se on helppokäyttöinen ja näyttää hyvältä. Vaikka saatamme vielä vaihtaa sitä myöhemmin...
@@ -32,6 +31,7 @@ Orange
 
 ### nodejs scheduler-kirjasto ⌚
 **Cron**
+
 Miksi valitsimme cron-paketin node-cronin ja node-schedulerin sijaan?
 
 Vaikka node-cron ja node-scheduler ovat molemmat suosittuja vaihtoehtoja, huomasimme, että Cron tarjosi useita etuja, jotka tekivät siitä parhaan valinnan tarpeisiimme.
