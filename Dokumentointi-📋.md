@@ -1,4 +1,4 @@
-# Dokumentaatio 📋
+# Dokumentaatio
 
 Dokumentaation tarkoituksena on kertoa, **mitä on tehty**, ei niinkään, miten asiat on tehty.
 Dokumentaation perusteella toisen ammattilaisen pitäisi pystyä luomaan sovellus tai tietojärjestelmä uudelleen.
