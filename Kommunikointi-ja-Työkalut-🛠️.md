@@ -45,6 +45,12 @@ Orange
 
 ---
 
+### UI-kirjasto **Tailwind CSS**
+Tailwind CSS nopeuttaa CSS tyylien kirjoittamista suoraan html luokkiin.
+Tätä käytetään Bootstrapin sijaan, sillä se mahdollistaa minkä tahansa mukautetun suunnittelun luomisen verrattuna Bootstrapiin, joka on rajoittavampi
+
+---
+
 ### Chart-kirjasto 📊
 Päätimme käyttää Chart.js -työkalua. Vaikka esim. Google Charts ja D3 ovat molemmat suosittuja vaihtoehtoja, valittiin Chart.js koska se:
 1. On helppo käyttää ja konfiguroida
