@@ -2,7 +2,8 @@ Tuodaan syksyn harjoituksen aikana kirjoitettu koodi main-haaraan. Sen jälkeen 
 
 ### Tässä ovat näyttöön liittyvät tehtävät:
 
-1. **Sivu joka ennustaa sähkön hintaa 12 tuntia eteenpäin säätietojen perusteella**
+1. **Sivu joka ennustaa sähkön hintaa 12 tuntia eteenpäin säätietojen perusteella**, 
+   _Jari_
 
     Säätiedot saadaan olemassa olevan koodin perusteella, mutta tietokantaan tarvitaan lisää tauluja ja näkymiä ennusteen tekemiseen. Kehitystiimi luo ennustamista varten tekoälyä hyödyntävän moduulin, jota käyttämällä ennustetaulukko saadaan luotua ja näytettyä se sovelluksen web-sivulla. Tekoälykirjastona käytetään brain.js-kirjastoa. Suunnitteluvaiheessa voi myös kokeilla ja arvioida ennusteiden luotettavuutta Orange Datamaining-sovelluksen työkaluilla.
 
@@ -17,7 +18,7 @@ Tuodaan syksyn harjoituksen aikana kirjoitettu koodi main-haaraan. Sen jälkeen 
     * sähkön tuntihinta
     * Lämpö- ja tuulitietojen tulee olla vähintään 4:ltä paikkakunnalta.
 
-2. **Asiakas haluaa, että sovellus hakee lämpötilaennusteet suurimmista kaupungeista:**
+2. **Asiakas haluaa, että sovellus hakee lämpötilaennusteet suurimmista kaupungeista:**, _Victoria_
 
     * Helsinki
     * Turku
