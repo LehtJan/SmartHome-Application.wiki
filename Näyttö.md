@@ -18,7 +18,7 @@ Tuodaan syksyn harjoituksen aikana kirjoitettu koodi main-haaraan. Sen jälkeen 
     * sähkön tuntihinta
     * Lämpö- ja tuulitietojen tulee olla vähintään 4:ltä paikkakunnalta.
 
-2. **Asiakas haluaa, että sovellus hakee lämpötilaennusteet suurimmista kaupungeista:**, _Victoria_
+2. **Asiakas haluaa, että sovellus hakee lämpötilaennusteet suurimmista kaupungeista:**, _Victoria_ TEHTY
 
     * Helsinki
     * Turku
